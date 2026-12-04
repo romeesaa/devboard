@@ -1,0 +1,17 @@
+Reference,Qty,Value_Part,Package_Footprint,Supplier_Pakistan,Supplier_URL,Est_Cost_PKR,Notes
+"C1,C2,C3,C4,C5,C6,C7,C8,C10,C11,C17",11,0.1uF (100nF) MLCC,0402 (1005 Metric),Daraz.pk / Ewall.com.pk,https://ewall.com.pk/products/0402/187,50,Pack quantity
+"C9,C12",2,1uF MLCC,0402 (1005 Metric),Daraz.pk / Robochacha.pk,https://www.robochacha.pk/product-category/components/smd/,50,Pack quantity
+"C13,C14",2,10uF (106) 50V MLCC,0603 (1608 Metric),EVE-eVision (evselectro.com),https://www.evselectro.com/10uf-106-50v-0603-mlcc-smd-multilayer-ceramic-capacitor-563,65,Min qty 5 @ Rs. 13
+"C15,C16",2,33pF MLCC,0402 (1005 Metric),Daraz.pk,https://www.daraz.pk/tag/smd-capacitor-0402/,50,Pack quantity
+J1,1,USB-C Receptacle (14P/16P),USB_C_Receptacle_HRO_TYPE-C-31-M-12,Digilog.pk / Daraz.pk,https://digilog.pk/products/connector-usb-3-1-type-c-connector-16-pin-female-socket,80,Verify 12/16-pin pad alignment
+"J2,J3",2,Conn_01x20 Male Header,PinHeader_1x20_P2.54mm,Digilog.pk / Electrobes.com,https://digilog.pk/products/40-pin-male-header-in-pakistan,30,Cut from 1x40 strip
+J4,1,Conn_01x03 Male Header,PinHeader_1x03_P2.54mm,Digilog.pk,https://digilog.pk/products/40-pin-male-header-in-pakistan,30,Cut from 1x40 strip
+"R1,R2",2,5.1K Resistor,0402 (1005 Metric),Ewall.com.pk / Robochacha.pk,https://ewall.com.pk/products/0402/187,30,Pack quantity
+"R3,R4",2,27 Ohm Resistor,0402 (1005 Metric),Ewall.com.pk / Robochacha.pk,https://ewall.com.pk/products/0402/187,30,Pack quantity
+"R5,R6",2,1K Resistor,0402 (1005 Metric),Ewall.com.pk / Robochacha.pk,https://ewall.com.pk/products/0402/187,30,Pack quantity
+R7,1,10K Resistor,0402 (1005 Metric),Ewall.com.pk / Robochacha.pk,https://ewall.com.pk/products/0402/187,30,Pack quantity
+SW1,1,SW_Push Tactile Button,SMD Push Button (Alps SKRK / 3x6mm),EVE-eVision / Daraz.pk,https://www.evselectro.com/tact-switch-push-button-2pin-3x6x4.3mm-spst-n0-smd-114,15,
+U1,1,RP2040 Microcontroller,QFN-56_7x7mm_P0.4mm,Daraz.pk (Overseas) / LCSC,https://www.daraz.pk/tag/pi-pico-rp2040/,450,Bare QFN-56 IC
+U2,1,W25Q128JVS (16MB Flash),SOIC-8_5.3x5.3mm_P1.27mm,MegaEshop.pk / Daraz.pk,https://megaeshop.pk/p/winbond-w25q128-flash-memory-chip-128mbit-16mb/,250,
+U3,1,MCP1700x-330xxTT (or XC6206P332MR),SOT-23 (3-Pin 3.3V LDO),MegaEshop.pk / Daraz.pk,https://megaeshop.pk/p/xc6206p332mr-662k-3-3v-0-5a-sot23-3-smd/,15,XC6206 (662K) is drop-in SOT-23 equivalent
+Y1,1,12 MHz Crystal,SMD_3225-4Pin_3.2x2.5mm,ElectronicStore.pk / Orwintech.com,https://electronicstore.pk/product-category/crystal-oscillator/,60,
