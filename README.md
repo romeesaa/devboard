@@ -1,6 +1,8 @@
 # devboard
 a cute little devboard made with the hackclubs blueprint guide.
 
+# everything i learnt
+i was able to learn abt routing, and alot of other theory as mentioned in my journal
 # The project in its glory
 
 <img width="292" height="607" alt="image" src="https://github.com/user-attachments/assets/8bcde09d-9c4f-452a-8eb1-1ccc2e4b8f58" />
