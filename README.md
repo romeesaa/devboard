@@ -6,6 +6,7 @@ i was able to learn abt routing, and alot of other theory as mentioned in my jou
 # The project in its glory
 
 <img width="292" height="607" alt="image" src="https://github.com/user-attachments/assets/8bcde09d-9c4f-452a-8eb1-1ccc2e4b8f58" />
+<img width="584" height="731" alt="Screenshot 2026-12-04 215737" src="https://github.com/user-attachments/assets/d184975b-390c-4403-bab9-9001675c36ad" />
 
 # 3d view
 
