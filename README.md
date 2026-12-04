@@ -18,5 +18,5 @@ a cute little devboard made the hackclubs blueprint guide.
 
 # lapse sessions :
 check out my lapse here !
-https://lapse.hackclub.com/user/@mesa
+https://lapse.hackclub.com/user/@mesa (uh sorry reviewer, u will need to find them but they are there trust)
 p.s i struggled alot with the routing and stuff, like i re-routed 5 times smth and it took me around hmmm alot of time
